@@ -1,0 +1,30 @@
+{
+  "name": "digital-finance-ui",
+  "version": "1.0.0",
+  "description": "Digital Finance design system — React components + Tailwind preset.",
+  "type": "module",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./styles.css": "./dist/styles.css",
+    "./tailwind.preset": "./tailwind.preset.js"
+  },
+  "files": [
+    "src",
+    "dist",
+    "tailwind.preset.js",
+    "README.md"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "peerDependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "dependencies": {
+    "lucide-react": "^0.460.0"
+  },
+  "license": "UNLICENSED"
+}
